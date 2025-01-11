@@ -43,3 +43,7 @@
 ## Skip counting (mod only)
 * /skip add: Increment a user's skip count, and ban them if needed
 * /skip remove: Decrement a user's skip count
+
+
+# Info
+This bot is used to manage the Layout List's website and Discord server. It is a fork of the AREDL Manager bot, with some exclusive features built for the LL's level submission process. Most commands are mod-only, and there aren't any Super Fun And Awesome Silly commands, but I do want to add some of those. Feel free to contribute to this bot via [Pull Request](https://github.com/sphericle/layout-list-bot/pulls)!
