@@ -39,3 +39,7 @@
 ## Flag (mod only)
 * /flag set: Set a user's flag on the list
 * /flag remove: Remove a user's flag from the list
+
+## Skip counting (mod only)
+* /skip add: Increment a user's skip count, and ban them if needed
+* /skip remove: Decrement a user's skip count
