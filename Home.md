@@ -1,3 +1,6 @@
+# Commands list
+
+
 ## /vote:
 * /vote submit: Submit a level to the list, to be voted on by the reliable team
 * /vote dm: Enable/disable Discord DMs when your levels are voted on
