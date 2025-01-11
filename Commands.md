@@ -1,0 +1,38 @@
+## /vote:
+* /vote submit: Submit a level to the list, to be voted on by the reliable team
+* /vote dm: Enable/disable Discord DMs when your levels are voted on
+* /vote check: Check the current vote of your level
+* /vote share: Give another user in the Layout List server access to see your level's vote
+
+
+## /list (mod only):
+* /list place: Place a level on the list
+* /list edit: Edit a level's info on the list
+* /list move: Move a level to a new position
+* /list remove: Remove/hide a level on the list
+* /list restore: Restore a level previously removed, with all its old data
+* /list renameuser: Rename a user on the leaderboard
+
+
+## Records (mod only)
+* /record add: Add a record to the list
+* /record addlast: Reuse the data from the last record added to the list, onto a different level.
+* /record edit: Edit a record on the list
+* /record delete: Delete a record from the list
+
+
+## Packs (mod only)
+> This command is unfinished.
+* /pack create: Create a pack on the list
+* /pack edit: Edit a pack's info
+* /pack remove: Remove a pack
+
+## Reliable (mod only)
+* /reliable yes: Add a yes vote to the current level
+* /reliable no: Add a no vote to the current level
+* /reliable accept: Accept this level
+* /reliable reject: Reject this level
+
+## Flag (mod only)
+* /flag set: Set a user's flag on the list
+* /flag remove: Remove a user's flag from the list
