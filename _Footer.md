@@ -1,0 +1,1 @@
+If you have any ideas for this bot, please [open an issue](https://github.com/sphericle/layout-list-bot/issues)!
