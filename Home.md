@@ -17,30 +17,30 @@
 * /list renameuser: Rename a user on the leaderboard
 
 
-## Records (mod only)
+## /record (mod only)
 * /record add: Add a record to the list
 * /record addlast: Reuse the data from the last record added to the list, onto a different level.
 * /record edit: Edit a record on the list
 * /record delete: Delete a record from the list
 
 
-## Packs (mod only)
+## /pack (mod only)
 > This command is unfinished.
 * /pack create: Create a pack on the list
 * /pack edit: Edit a pack's info
 * /pack remove: Remove a pack
 
-## Reliable (mod only)
+## /reliable (mod only)
 * /reliable yes: Add a yes vote to the current level
 * /reliable no: Add a no vote to the current level
 * /reliable accept: Accept this level
 * /reliable reject: Reject this level
 
-## Flag (mod only)
+## /flag (mod only)
 * /flag set: Set a user's flag on the list
 * /flag remove: Remove a user's flag from the list
 
-## Skip counting (mod only)
+## /skip counting (mod only)
 * /skip add: Increment a user's skip count, and ban them if needed
 * /skip remove: Decrement a user's skip count
 
