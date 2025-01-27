@@ -22,6 +22,7 @@
 * /record addlast: Reuse the data from the last record added to the list, onto a different level.
 * /record edit: Edit a record on the list
 * /record delete: Delete a record from the list
+* /record ban: Remove all records held by a user
 
 
 ## /pack (mod only)
