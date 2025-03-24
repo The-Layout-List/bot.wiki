@@ -26,12 +26,12 @@
 
 
 ## /bulkrecord (mod only)
-* /record add: Start a bulk record session
-* /record addlevel: Add a level to the current session
-* /record edit: Edit the main record data
-* /record delete: Delete a record from the session
-* /record editlevel: Edit a specific level's record information
-* /record view: Resend the embed for your current session
+* /bulkrecord add: Start a bulk record session
+* /bulkrecord addlevel: Add a level to the current session
+* /bulkrecord edit: Edit the main record data
+* /bulkrecord delete: Delete a record from the session
+* /bulkrecord editlevel: Edit a specific level's record information
+* /bulkrecord view: Resend the embed for your current session
 
 
 
