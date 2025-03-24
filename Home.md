@@ -25,6 +25,16 @@
 * /record ban: Remove all records held by a user
 
 
+## /bulkrecord (mod only)
+* /record add: Start a bulk record session
+* /record addlevel: Add a level to the current session
+* /record edit: Edit the main record data
+* /record delete: Delete a record from the session
+* /record editlevel: Edit a specific level's record information
+* /record view: Resend the embed for your current session
+
+
+
 ## /pack (mod only)
 > This command is unfinished.
 * /pack create: Create a pack on the list
