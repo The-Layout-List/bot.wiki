@@ -16,7 +16,6 @@
 * /list restore: Restore a level previously removed, with all its old data
 * /list renameuser: Rename a user on the leaderboard
 
-
 ## /record (mod only)
 * /record add: Add a record to the list
 * /record addlast: Reuse the data from the last record added to the list, onto a different level.
@@ -24,22 +23,20 @@
 * /record delete: Delete a record from the list
 * /record ban: Remove all records held by a user
 
-
 ## /bulkrecord (mod only)
-* /bulkrecord add: Start a bulk record session
-* /bulkrecord addlevel: Add a level to the current session
-* /bulkrecord edit: Edit the main record data
-* /bulkrecord delete: Delete a record from the session
-* /bulkrecord editlevel: Edit a specific level's record information
-* /bulkrecord view: Resend the embed for your current session
-
-
+* /bulkrecord add: Start a bulk record "session".
+* /bulkrecord view: Show all records you're currently checking.
+* /bulkrecord addlevel: Add a level to this bulk record session.
+* /bulkrecord delete: Stop this bulk record session
+* /bulkrecord edit: Edit the core data for this record (e.g. username, completion link)
+* /bulkrecord editlevel: Edit the data for a specific level's record (e.g. enjoyment)
 
 ## /pack (mod only)
-> This command is unfinished.
 * /pack create: Create a pack on the list
 * /pack edit: Edit a pack's info
 * /pack remove: Remove a pack
+* /pack addlevel: Add a level to a pack
+* /pack removelevel: Remove a level from a pack
 
 ## /reliable (mod only)
 * /reliable yes: Add a yes vote to the current level
@@ -51,10 +48,10 @@
 * /flag set: Set a user's flag on the list
 * /flag remove: Remove a user's flag from the list
 
-## /skip counting (mod only)
+## /skip (mod only)
 * /skip add: Increment a user's skip count, and ban them if needed
 * /skip remove: Decrement a user's skip count
 
 
 # Info
-This bot is used to manage the Layout List's website and Discord server. It is a fork of the AREDL Manager bot, with some exclusive features built for the LL's level submission process. Most commands are mod-only, and there aren't any Super Fun And Awesome Silly commands, but I do want to add some of those. Feel free to contribute to this bot via [Pull Request](https://github.com/sphericle/layout-list-bot/pulls)!
+This bot is used to manage the Layout List's website and Discord server. It is a fork of the AREDL Manager bot, with some exclusive features built for the LL's level submission process. Feel free to contribute to this bot via [Pull Request](https://github.com/sphericle/layout-list-bot/pulls)!
